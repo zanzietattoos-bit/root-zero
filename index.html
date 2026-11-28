@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ROOT//ZERO — 404: NO WITNESSES</title>
+<link rel="stylesheet" href="css/style.css">
+<meta name="description" content="ROOT//ZERO — 404: NO WITNESSES. 14-track offline album player.">
+<meta property="og:title" content="ROOT//ZERO — 404: NO WITNESSES">
+<meta property="og:type" content="music.album">
+<meta property="og:image" content="artwork/cover.jpg">
+<link rel="icon" href="artwork/cover_web.jpg">
+</head>
+<body>
+<div class="crt" aria-hidden="true"></div>
+<a class="skip" href="#tracklist">Skip to tracklist</a>
+<header class="topbar">
+  <span class="tag">EVIDENCE ARCHIVE</span>
+  <span class="sep">//</span>
+  <span>CASE <span class="redact" aria-label="redacted">██████</span>-404</span>
+  <span class="sep">//</span>
+  <span class="dim">CLASSIFICATION: <b class="red">RESTRICTED</b></span>
+  <span class="grow"></span>
+  <span class="dim" id="clock">LOCAL FILE · OFFLINE</span>
+</header>
+
+<main>
+<section class="album" aria-labelledby="albumTitle">
+  <figure class="cover">
+    <img src="artwork/cover_web.jpg" alt="Album cover: an evidence card with a cassette pressed into plum leather, a brass button and fingerprints, labelled ROOT//ZERO and 404: NO WITNESSES" width="800" height="800">
+    <figcaption>EXHIBIT A — EVD-3147 · CASSETTE IMPRESSION · COVER ART: ROOK ANVIL</figcaption>
+  </figure>
+  <div class="meta">
+    <p class="prompt">root@zero:~$ cat /evidence/404/README<span class="cursor" aria-hidden="true"></span></p>
+    <p class="artist">ROOT//ZERO</p>
+    <h1 id="albumTitle">404: NO WITNESSES</h1>
+    <dl class="facts">
+      <div><dt>FILES</dt><dd id="trackCount">14 TRACKS</dd></div>
+      <div><dt>RUNTIME</dt><dd id="totalTime">--:--</dd></div>
+      <div><dt>FORMAT</dt><dd>MP3 320 kbps · 48 kHz</dd></div>
+      <div><dt>STATUS</dt><dd class="red">NO WITNESSES FOUND</dd></div>
+    </dl>
+    <div class="actions">
+      <button type="button" class="btn primary" id="playAlbum" aria-label="Play album from track 1">▶ PLAY ALBUM</button>
+      <a class="btn" id="dlAlbum" href="https://drive.google.com/drive/folders/1Tm4pWPOXR1FDQm6eDAbXHzoDzAXgbhjm" target="_blank" rel="noopener noreferrer">↓ DOWNLOAD ALBUM (DRIVE)</a>
+    </div>
+    <p class="note dim">Keys: <kbd>Space</kbd> play/pause · <kbd>←</kbd>/<kbd>→</kbd> seek 5s · <kbd>N</kbd>/<kbd>P</kbd> next/prev · <kbd>M</kbd> mute · <kbd>↑</kbd>/<kbd>↓</kbd> volume</p>
+  </div>
+</section>
+
+<section aria-labelledby="tlHead" class="tracks">
+  <h2 id="tlHead" class="sechead"><span>EVIDENCE LOG</span><span class="dim">ITEM · TITLE · RUNTIME</span></h2>
+  <ol id="tracklist" class="tracklist"></ol>
+  <noscript><p class="err">JavaScript is off. Audio files are in the <code>audio/</code> folder and can be opened directly.</p></noscript>
+</section>
+
+<footer class="foot dim">
+  <p>ROOT//ZERO — 404: NO WITNESSES. Fictional artist. Audio generated in Suno; takes chosen with machine-assisted analysis (not human listening). See <a href="README.md">README.md</a> and <a href="manifest.json">manifest.json</a>. Per-track MP3 links work on this page; the full album ZIP, WAV masters and alternate takes are in the Drive folder.</p>
+</footer>
+</main>
+
+<div class="player" role="region" aria-label="Audio player">
+  <div class="np">
+    <span class="np-label dim" id="npLabel">NO SIGNAL</span>
+    <span class="np-title" id="npTitle" aria-live="polite">Select a track</span>
+  </div>
+  <div class="controls">
+    <button type="button" class="ic" id="prevBtn" aria-label="Previous track">|&#9664;&#xFE0E;</button>
+    <button type="button" class="ic big" id="playBtn" aria-label="Play">▶</button>
+    <button type="button" class="ic" id="nextBtn" aria-label="Next track">&#9654;&#xFE0E;|</button>
+  </div>
+  <div class="seekwrap">
+    <span class="time" id="curTime">0:00</span>
+    <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="Seek">
+    <span class="time" id="durTime">0:00</span>
+  </div>
+  <div class="vol">
+    <button type="button" class="ic" id="muteBtn" aria-label="Mute" aria-pressed="false">VOL</button>
+    <input type="range" id="volume" min="0" max="100" value="90" aria-label="Volume">
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+</div>
+<audio id="audio" preload="metadata"></audio>
+<script src="js/player.js"></script>
+</body>
+</html>
