@@ -90,6 +90,7 @@ $("playAlbum").addEventListener("click",function(){ load(0,true); });
 audio.volume=vol.value/100; paint(vol); paint(seek);
 
 document.addEventListener("keydown",function(e){
+  if(document.documentElement.classList.contains("locked")) return;
   if(e.ctrlKey||e.metaKey||e.altKey) return;
   var tg=e.target, tag=tg&&tg.tagName;
   if(tag==="INPUT"&&tg.type==="range"&&(e.key.indexOf("Arrow")===0)) return; // let sliders handle arrows
